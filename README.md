@@ -44,7 +44,7 @@ npm install -g @nosana/cli
 nosana job post --file nosana/job-definition.json --market <GPU_MARKET_ADDRESS> --timeout 60
 # when the job is running, point the checker at the exposed endpoint:
 python3 continuity_check.py examples/chapter1.txt examples/chapter2.txt \
-  --backend ollama --base-url https://<job-endpoint>.node.k8s.prd.nos.ci
+  --backend ollama --base-url <job-endpoint-url-shown-by-nosana>
 ```
 
 The template runs `ollama/ollama` with GPU enabled, pulls `$MODEL` (default `qwen2.5:7b-instruct`, ~8 GB VRAM) and exposes port 11434. Change `MODEL` and `required_vram` to fit your market.
